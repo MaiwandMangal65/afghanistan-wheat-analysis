@@ -1,0 +1,64 @@
+# Python environments and generated interpreter/test caches
+venv/
+.venv/
+env/
+.env/
+ENV/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Build artifacts and temporary/editor files
+build/
+dist/
+*.egg-info/
+*.egg
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Local credentials, account configuration and private agent context
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.azure/
+.ssh/
+.codex/
+.agents/
+.netrc
+_netrc
+.pypirc
+credentials.json
+client_secret*.json
+service-account*.json
+secrets/
+private/
+
+# Phase 13 machine-specific validation logs, resolution metadata and inventories.
+# Retain the earlier research tables, figures and hash-linked test evidence.
+/outputs/github_preparation/
+
+# Deliberately do not ignore data/, outputs/figures/, historical tables, reports,
+# or source code. Their publication still requires the source-license review.

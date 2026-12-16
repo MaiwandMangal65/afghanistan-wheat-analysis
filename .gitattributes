@@ -1,0 +1,9 @@
+# Historical SHA-256 records include exact bytes. Prevent platform checkout or
+# staging settings from silently rewriting line endings in the approved archive.
+* -text
+
+# Explicit binary treatment for figures and any future document exports.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
